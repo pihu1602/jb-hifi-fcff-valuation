@@ -16,6 +16,6 @@ Limitations I identified
 •	So A$124.08 is a model-dependent estimate, not a price target.
 
 
-Tools
+Tools:
 Microsoft Excel (formula-driven model across Input and Assumptions, Prices and Returns, Beta and Cost of Capital, FCFF, Sensitivity and Scenarios sheets), Yahoo Finance data.
 
