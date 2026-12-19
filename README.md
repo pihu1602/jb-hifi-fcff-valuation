@@ -14,6 +14,8 @@ Limitations I identified
 •	Forecast cash is a balancing figure from the balance sheet, not a separately modelled cash flow. Projected average net cash (A$2,215m) is far above FY2026 actual net cash (A$206.5m), which pushes the equity weight above 100% and the WACC up.
 •	Forecast capex is held at zero because PPE is held constant in the supplied forecast.
 •	So A$124.08 is a model-dependent estimate, not a price target.
+
+
 Tools
 Microsoft Excel (formula-driven model across Input and Assumptions, Prices and Returns, Beta and Cost of Capital, FCFF, Sensitivity and Scenarios sheets), Yahoo Finance data.
 
